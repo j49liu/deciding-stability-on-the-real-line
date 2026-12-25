@@ -5,8 +5,13 @@ The Lean project proves the main results of Sections 2–8 of the manuscript.
 Start with [Verified.lean](Scalar/Verified.lean) for the conclusions that use
 complex Schanuel, [FixedFamilies.lean](Scalar/FixedFamilies.lean) for the
 one-parameter hardness results, and [BasinReduction.lean](Scalar/BasinReduction.lean)
-for the basin impossibility theorems. The [theorem guide](THEOREMS.md) gives the
-precise promises and the differences between the formal and printed proofs.
+for the basin impossibility theorems.
+[EquilibriumCount.lean](Scalar/EquilibriumCount.lean) proves the sharp
+threshold for a sink with a bounded basin when all equilibria are hyperbolic.
+With at most four equilibria, including the origin, both endpoints are
+computable. With at most five, no algorithm always finds an inner radius.
+The [theorem guide](THEOREMS.md) gives the precise promises and the
+differences between the formal and printed proofs.
 OpenAI Codex assisted in developing and checking the formalization.
 
 ## Reproduce the full check
@@ -30,9 +35,9 @@ then checks [Arithmetic.lean](Scalar/Arithmetic.lean), [Verified.lean](Scalar/Ve
 and [AuditFull.lean](AuditFull.lean) together with the external Schanuel proof.
 It exits unsuccessfully on a failed command, a missing or duplicated audit
 entry, or an axiom outside `propext`, `Classical.choice` and `Quot.sound`.
-The current lists contain 92 core declarations and 20 joint declarations.
+The current lists contain 104 core declarations and 21 joint declarations.
 The full audit also asks Lean for the transitive axiom dependencies of
-all 6,400 declarations in the 259 project modules, including private
+all 6,721 declarations in the 279 project modules, including private
 lemmas and generated auxiliaries. The verifier checks that the module
 count agrees with the source tree.
 An explicit hypothesis in a theorem's type does not appear in an axiom list.

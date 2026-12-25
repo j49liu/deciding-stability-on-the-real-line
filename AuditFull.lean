@@ -4,6 +4,7 @@ import Scalar.Verified
 #print axioms Scalar.closed_zero_decidable
 #print axioms Scalar.Verified.compact
 #print axioms Scalar.Verified.classification
+#print axioms Scalar.Verified.five_half
 #print axioms Scalar.Verified.analytic_decisions
 #print axioms Scalar.Verified.leading
 #print axioms Scalar.Verified.radius

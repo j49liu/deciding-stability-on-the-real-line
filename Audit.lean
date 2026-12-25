@@ -91,3 +91,15 @@ import Scalar
 #print axioms Scalar.ls_iff_las_of_isolated
 #print axioms Scalar.mem_basin_iff_radii
 #print axioms Scalar.basin_reduction
+#print axioms Scalar.FourSink.inner
+#print axioms Scalar.FourSink.endpoints
+#print axioms Scalar.Cross.unique_machine
+#print axioms Scalar.Cross.low_hit
+#print axioms Scalar.Cross.near_target
+#print axioms Scalar.Cross.crossings
+#print axioms Scalar.five_encoding
+#print axioms Scalar.FiveData.derivative_bound
+#print axioms Scalar.FiveData.jet
+#print axioms Scalar.FiveData.hyperbolic
+#print axioms Scalar.five_reduction
+#print axioms Scalar.equilibrium_threshold

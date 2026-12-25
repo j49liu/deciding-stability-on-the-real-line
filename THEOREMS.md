@@ -47,6 +47,14 @@ The last three rows assume LAS. The last two also assume a bounded basin.
 With isolation promised, LS and LAS coincide and are decidable even on
 the smooth class. The input need not contain an isolation radius.
 
+For a smooth sink with bounded basin and only hyperbolic equilibria,
+count all distinct equilibria on the real line, including zero. With an
+upper bound of four, an algorithm computes both endpoints and an inner
+radius. With an upper bound of five, membership of 1/2 is Π⁰₁-complete.
+No uniform algorithm produces an inner radius or approximates the right
+endpoint to error 1/4, even with the left endpoint fixed at −1 and the
+entire Taylor series at zero fixed at −x.
+
 ## Correspondence with the manuscript
 
 The table points to the main statements in [Verified](Scalar/Verified.lean)
@@ -79,6 +87,8 @@ for supporting lemmas identify the parts that serve the same purpose.
 | Corollary 8.2 | Analytic basins and undecidable boundedness | [AnalyticResults](Scalar/AnalyticResults.lean), [BasinEntire](Scalar/BasinEntire.lean) · `Verified.analytic_basin`, `no_bounded_entire` |
 | Theorem 8.3 | Membership, endpoint degree and impossibility results | [BasinReduction](Scalar/BasinReduction.lean), [BasinDegree](Scalar/BasinDegree.lean) · `Verified.classification`, `Verified.degree`, `basin_reduction`, `no_inner_radius`, `no_quarter_approximation` |
 | Remark 8.4 | Individual computability | [BasinIndividual](Scalar/BasinIndividual.lean) · `BasinGap.individual` |
+| Theorem 8.5 | Sharp count of hyperbolic equilibria | [Four](Scalar/Four.lean), [EquilibriumCount](Scalar/EquilibriumCount.lean), [FiveBasin](Scalar/FiveBasin.lean), [FiveReduction](Scalar/FiveReduction.lean) · `FourSink.inner`, `FourSink.endpoints`, `five_reduction`, `equilibrium_threshold`, `Verified.five_half` |
+| Lemma 8.6 | Exactly two simple crossings for a halting input | [CrossEncoding](Scalar/CrossEncoding.lean), [CrossGrowth](Scalar/CrossGrowth.lean), [CrossSeparation](Scalar/CrossSeparation.lean) · `five_encoding`, `FiveData.derivative_bound`, `Cross.crossings` |
 
 ## Points to check when comparing the proofs
 
@@ -132,3 +142,17 @@ for supporting lemmas identify the parts that serve the same purpose.
   The fixed family uses the first successful interpreter bound on a
   program and its input. Each radius is individually computable although
   no uniform algorithm can approximate them all to error 1/4.
+- **Counting equilibria.** `FourSink` and `FiveSink` give upper bounds.
+  The algorithm for four uses strict signs at rational points and needs
+  neither a supplied radius nor a zero test. The reduction into `FiveSink`
+  gives three equilibria if the program runs forever and five if it halts.
+  [CrossMachine](Scalar/CrossMachine.lean) retains the unique natural
+  witness from single-fold representation. [CrossPenalty](Scalar/CrossPenalty.lean)
+  excludes negative lattice coordinates directly. The nested sines may
+  use any fixed ordering of the coordinates after the time variable.
+  [CrossSyntax](Scalar/CrossSyntax.lean) proves differentiability of the
+  auxiliary function on the whole line and verifies its expression
+  after substituting 1/x, as used in the field.
+  [FiveField](Scalar/FiveField.lean) inverts the crossing locations and
+  proves hyperbolicity and agreement to every order with the linear sink.
+  Only the upper bound for membership in Theorem 8.5 uses complex Schanuel.

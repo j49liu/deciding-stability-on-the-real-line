@@ -23,3 +23,4 @@ import Scalar.Relations
 import Scalar.FixedFamilies
 import Scalar.BasinSupplied
 import Scalar.Oracle
+import Scalar.EquilibriumCount

@@ -5,6 +5,7 @@ import Scalar.Relations
 import Scalar.TailResults
 import Scalar.AnalyticResults
 import Scalar.AnalyticRecognition
+import Scalar.EquilibriumCount
 
 /-! Main results with both external arithmetic proofs included. -/
 namespace Scalar.Verified
@@ -13,6 +14,12 @@ open scoped Computability
 theorem rational_relations : Relations.Procedure := complex_schanuel.rational_relations
 
 theorem compact : CompactTests := complex_schanuel.compactTests
+
+/-- The matching upper bound for membership in the five-equilibrium class. -/
+theorem five_half :
+    CompleteFor PiOne FiveSink (fun a => (1 / 2 : ℝ) ∈ Basin a.field) := by
+  obtain ⟨_,h,-⟩ := five_encoding
+  exact h.half_complete complex_schanuel.compactFailures
 
 theorem classification :
     CompleteFor PiTwo Expr.Valid (fun a => LS a.field) ∧

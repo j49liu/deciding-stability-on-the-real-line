@@ -1,4 +1,4 @@
-Build completed successfully (15193 jobs).
+Build completed successfully (15213 jobs).
 'Scalar.encode_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Scalar.ls_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Scalar.gas_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -91,7 +91,19 @@ Build completed successfully (15193 jobs).
 'Scalar.ls_iff_las_of_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Scalar.mem_basin_iff_radii' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Scalar.basin_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
-Audit passed for 92 declarations
+'Scalar.FourSink.inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scalar.FourSink.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scalar.Cross.unique_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scalar.Cross.low_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scalar.Cross.near_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scalar.Cross.crossings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scalar.five_encoding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scalar.FiveData.derivative_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scalar.FiveData.jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scalar.FiveData.hyperbolic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scalar.five_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scalar.equilibrium_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audit passed for 104 declarations
 Checking Scalar.Arithmetic
 Checking Scalar.Verified
 Checking AuditFull
@@ -99,6 +111,7 @@ Checking AuditFull
 'Scalar.closed_zero_decidable' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Scalar.Verified.compact' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Scalar.Verified.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Scalar.Verified.five_half' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Scalar.Verified.analytic_decisions' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Scalar.Verified.leading' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Scalar.Verified.radius' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -115,5 +128,5 @@ Checking AuditFull
 'Scalar.Verified.multivariate_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Scalar.Verified.supplied_membership' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Scalar.Verified.supplied_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
-Checked 6400 declarations in 259 Scalar modules
-AuditFull passed for 20 declarations
+Checked 6721 declarations in 279 Scalar modules
+AuditFull passed for 21 declarations
